@@ -1,62 +1,65 @@
-# code-with-quarkus
+# 🚀 Quarkus Demo Setup Instructions
 
-This project uses Quarkus, the Supersonic Subatomic Java Framework.
+Please follow these steps to prepare your environment before the interview.
 
-If you want to learn more about Quarkus, please visit its website: <https://quarkus.io/>.
+---
 
-## Running the application in dev mode
+## 1️⃣ Retrieve the Code
+Clone the repository:  
+👉 [https://github.com/z-vvauban/code-with-quarkus](https://github.com/z-vvauban/code-with-quarkus)
 
-You can run your application in dev mode that enables live coding using:
+---
 
-```shell script
+## ☕ 2️⃣ Install Java 21
+Ensure **Java 21** is installed on your machine.  
+If not, download and install it before proceeding.
+
+---
+
+## 🖥️ 3️⃣ Prepare Your IDE
+You can use your preferred IDE:
+- IntelliJ IDEA
+- NetBeans
+- VS Code
+
+---
+
+## 🐳 4️⃣ Install Docker
+Install **Docker Desktop** or an equivalent alternative such as:
+- Rancher Desktop
+- Podman
+
+---
+
+## ▶️ 5️⃣ Run Docker Compose
+From the project root, start the containers:
+
+```bash
+docker-compose up -d
+```
+
+✅ Verify that all containers are running successfully.
+
+## 🌐 6️⃣ Start the Quarkus Project
+Run the Quarkus demo application:
+
+```bash
 ./mvnw quarkus:dev
 ```
 
-> **_NOTE:_**  Quarkus now ships with a Dev UI, which is available in dev mode only at <http://localhost:8080/q/dev/>.
+Then open:
+👉 http://localhost:8080/hello
 
-## Packaging and running the application
+You should see the message:
 
-The application can be packaged using:
-
-```shell script
-./mvnw package
+```bash
+Hello from Quarkus REST
 ```
 
-It produces the `quarkus-run.jar` file in the `target/quarkus-app/` directory.
-Be aware that it’s not an _über-jar_ as the dependencies are copied into the `target/quarkus-app/lib/` directory.
+## 🎯 Final Step
 
-The application is now runnable using `java -jar target/quarkus-app/quarkus-run.jar`.
+ - ✅ If everything works → we’ll move to live coding during the interview.
+ - ⚠️ If something doesn’t work → please contact us so we can help you fix the issues.
 
-If you want to build an _über-jar_, execute the following command:
 
-```shell script
-./mvnw package -Dquarkus.package.jar.type=uber-jar
-```
-
-The application, packaged as an _über-jar_, is now runnable using `java -jar target/*-runner.jar`.
-
-## Creating a native executable
-
-You can create a native executable using:
-
-```shell script
-./mvnw package -Dnative
-```
-
-Or, if you don't have GraalVM installed, you can run the native executable build in a container using:
-
-```shell script
-./mvnw package -Dnative -Dquarkus.native.container-build=true
-```
-
-You can then execute your native executable with: `./target/code-with-quarkus-1.0.0-SNAPSHOT-runner`
-
-If you want to learn more about building native executables, please consult <https://quarkus.io/guides/maven-tooling>.
-
-## Provided Code
-
-### REST
-
-Easily start your REST Web Services
-
-[Related guide section...](https://quarkus.io/guides/getting-started-reactive#reactive-jax-rs-resources)
+Do you also want me to make a **quick checklist version** (just the essential commands and URLs) that candid
